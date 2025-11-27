@@ -58,6 +58,10 @@
     padding: 15px 20px;
     align-items: center;
     border-bottom: 1px solid #3c3c3c;
+    transition: 0.25s ease;
+}
+.table-layout:hover{
+    background-color: #0f0566;
 }
 .market-cap{
     text-align: right;
@@ -100,3 +104,332 @@
         width: 100px;
     }
 }
+
+/* FEATURES SECTION */
+.features {
+    max-width: 1200px;
+    margin: 120px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.features h2 {
+    font-size: max(3.5vw, 32px);
+    margin-bottom: 15px;
+}
+
+.features-subtitle {
+    color: #d3d3d3;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 50px auto;
+    line-height: 1.6;
+}
+
+/* GRID UPDATED → 3 COLUMNS */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+/* CARD DESIGN → Bigger, beautiful */
+.feature-card {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 35px 25px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+    transition: 0.3s ease;
+    min-height: 200px;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: #7927ff;
+    background: rgba(255, 255, 255, 0.09);
+}
+
+.feature-icon {
+    font-size: 45px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #d3d3d3;
+    font-size: 15px;
+    line-height: 1.5;
+    max-width: 260px;
+    margin: 0 auto;
+}
+
+/* RESPONSIVE FIX — very important */
+@media (max-width: 950px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 30px 20px;
+    }
+}
+
+/* PRICING SECTION */
+.pricing {
+    max-width: 1400px; /* Bigger width */
+    margin: 150px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.pricing h2 {
+    font-size: max(3.5vw, 35px);
+    margin-bottom: 15px;
+}
+
+.pricing-subtitle {
+    color: #d3d3d3;
+    font-size: 20px;
+    max-width: 750px;
+    margin: 0 auto 70px auto;
+    line-height: 1.7;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+/* CARD STYLE */
+.pricing-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 45px 35px;   /* Increased padding */
+    border-radius: 20px;
+    min-height: 420px;    /* Increased height */
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    transition: 0.35s ease;
+    position: relative;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+    border-color: #7927ff;
+}
+
+/* POPULAR CARD */
+.popular {
+    background: rgba(121, 39, 255, 0.2);
+    border-color: #7927ff;
+    transform: scale(1.08);
+}
+
+.tag {
+    position: absolute;
+    top: -15px;
+    right: 25px;
+    background: #7927ff;
+    padding: 6px 14px;
+    font-size: 13px;
+    border-radius: 8px;
+}
+
+/* PRICE */
+.price {
+    font-size: 45px;
+    margin: 15px 0 25px 0;
+}
+
+.price span {
+    font-size: 18px;
+    color: #d3d3d3;
+}
+
+/* FEATURES LIST */
+.pricing-features {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0 40px 0;
+    text-align: left;
+}
+
+.pricing-features li {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+.pricing-features .disabled {
+    opacity: 0.5;
+    text-decoration: line-through;
+}
+
+/* BUTTON */
+.pricing-btn {
+    width: 100%;
+    padding: 14px 0;
+    background: transparent;
+    border: 2px solid #7927ff;
+    color: white;
+    font-size: 17px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.pricing-btn:hover,
+.pricing-btn.active {
+    background: #7927ff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .popular {
+        transform: scale(1);
+    }
+    
+    .pricing-card {
+        min-height: 380px;
+    }
+}
+
+/* BLOG SECTION */
+.blog {
+    max-width: 1200px;
+    margin: 150px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.blog h2 {
+    font-size: max(3.5vw, 32px);
+    margin-bottom: 15px;
+}
+
+.blog-subtitle {
+    color: #d3d3d3;
+    max-width: 700px;
+    margin: 0 auto 50px;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+/* GRID */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+/* CARD */
+.blog-card {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(5px);
+    transition: 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-8px);
+    border-color: #7927ff;
+}
+
+/* IMAGE */
+.blog-img {
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    background-image: url('https://source.unsplash.com/1000x600/?crypto,bitcoin');
+}
+
+.blog-img.img2 {
+    background-image: url('https://images.unsplash.com/photo-1611078489935-e4555f1ef8bf');
+}
+
+.blog-img.img3 {
+    background-image: url('https://images.unsplash.com/photo-1621417814691-0f64e5b87ce2');
+}
+
+/* CONTENT */
+.blog-content {
+    padding: 20px 25px;
+    text-align: left;
+}
+
+.blog-tag {
+    display: inline-block;
+    background: #7927ff;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.blog-content h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.blog-content p {
+    color: #d3d3d3;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+.blog-btn {
+    background: transparent;
+    border: 1px solid #7927ff;
+    padding: 8px 18px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.blog-btn:hover {
+    background: #7927ff;
+}
+
+/* VIEW ALL */
+.blog-view-all {
+    margin-top: 40px;
+    padding: 12px 30px;
+    border-radius: 8px;
+    background: #7927ff;
+    border: none;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.blog-view-all:hover {
+    opacity: 0.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
