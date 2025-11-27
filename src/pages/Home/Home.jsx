@@ -33,7 +33,7 @@ const Home = () => {
         <section id='home'>
             <div className='home'>
                 <div className='hero'>
-                    <h1>Largest <br/> Crypto Marketplace</h1>
+                    <h1>Largest Crypto Marketplace</h1>
                     <p>Welcome to the world's largest cryptocurrency marketplace. Track real-time prices, market trends, and the latest updates from the world of cryptocurrency, all in one place.</p> <br/>
 
                     <p>Click the coin to view details</p>

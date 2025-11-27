@@ -12,10 +12,10 @@
     gap: 30px;
 }
 .hero h1{
-    font-size: max(4vw, 36px);
+    font-size: max(4vw, 30px);
 }
 .hero p{
-    width: 75%;
+    width: 75%;font-size: 20px;
     color: #e3e3e3;
     line-height: 1.5;
 }
@@ -108,7 +108,7 @@
 /* FEATURES SECTION */
 .features {
     max-width: 1200px;
-    margin: 120px auto;
+    margin: 100px auto;
     text-align: center;
     padding: 20px;
 }
@@ -189,7 +189,7 @@
 /* PRICING SECTION */
 .pricing {
     max-width: 1400px; /* Bigger width */
-    margin: 150px auto;
+    margin: 130px auto;
     text-align: center;
     padding: 20px;
 }
