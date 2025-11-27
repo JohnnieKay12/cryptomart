@@ -203,7 +203,7 @@
 
 
 /* RESPONSIVE */
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
 
     /* hide desktop menu */
     .nav-links {
@@ -250,3 +250,9 @@ nav ul li a.active::after {
     background: #00f0ff; /* your theme color */
     border-radius: 2px;
 }
+@media (max-width: 1024px) {
+    .logo {
+        width: 150px; /* reduced for tablets */
+    }
+}
+
